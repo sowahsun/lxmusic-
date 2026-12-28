@@ -124,10 +124,11 @@ jobs:
       # 这样 PHP 按时间排序时取到的最新就是兼容版。
       - name: Convert V120609 to Android6 compatible
         run: |
-          echo "🟠 [兼容] 正在把 V120609/优质 转成安卓6兼容版..."
-          if [ ! -d "V120609/优质" ]; then
-            echo "⚠️ 没找到 V120609/优质，跳过兼容转换。"
-            exit 0
+          SRC_DIR="${UPSTREAM_EXTRACTED_DIR:-$(ls -d V[0-9]* 2>/dev/null | grep -v 安卓 | sort | tail -n 1)}"
+          echo "🟠 [兼容] 正在把 $SRC_DIR 转成安卓6兼容版..."
+          if [ -z "$SRC_DIR" ] || [ ! -d "$SRC_DIR" ]; then
+            echo "❌ 没找到最新上游目录，SRC_DIR=$SRC_DIR"
+            exit 1
           fi
           mkdir -p /tmp/babel-tools && cd /tmp/babel-tools
           npm init -y >/dev/null 2>&1
@@ -142,9 +143,12 @@ jobs:
           const DST = SRC + '-安卓6兼容';
           fs.mkdirSync(DST, { recursive: true });
           let ok = 0, fail = 0;
-          for (const name of fs.readdirSync(SRC)) {
+          function walk(dir, rel) {
+           for (const name of fs.readdirSync(dir)) {
+            const full = path.join(dir, name), r = rel ? rel + '/' + name : name;
+            if (fs.statSync(full).isDirectory()) { walk(full, r); continue; }
             if (!name.toLowerCase().endsWith('.js')) continue;
-            const code = fs.readFileSync(path.join(SRC, name), 'utf8');
+            const code = fs.readFileSync(full, 'utf8');
             try {
               const out = babel.transformSync(code, {
                 sourceType: 'script',
@@ -158,7 +162,9 @@ jobs:
               fail++;
               console.log('✗ 跳过', r, '-', String(e.message || e).slice(0, 120));
             }
+           }
           }
+          walk(SRC, '');
           console.log('兼容转换完成：成功 ' + ok + ' 个，跳过 ' + fail + ' 个');
           JSEOF
           SRC_DIR="$SRC_DIR" node /tmp/convert_compat.js
