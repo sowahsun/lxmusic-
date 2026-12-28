@@ -5,7 +5,7 @@ permissions:
 
 on:
   schedule:
-    - cron: "0 6 * * *" # 每天北京时间 14:00 (UTC 时间 6:00) 运行一次
+    - cron: "30 15 * * *" # 北京时间23:30每天一次，上游晚间更新后同步
   workflow_dispatch: # 允许手动点击触发
 
 jobs:
@@ -170,6 +170,13 @@ jobs:
           SRC_DIR="$SRC_DIR" node /tmp/convert_compat.js
           ls -d -- "${SRC_DIR}-安卓6兼容"
           git add -- "${SRC_DIR}-安卓6兼容"
+          # 兼容包只保留最新7个，删旧替新（原版目录不动）
+          ls -d V*-安卓6兼容 2>/dev/null | sort | head -n -7 | while read -r old; do
+            echo "🗑️ 删除旧兼容包: $old"
+            git rm -r -q --cached -- "$old" 2>/dev/null || true
+            rm -rf -- "$old"
+          done
+          git add -A -- "V*-安卓6兼容" 2>/dev/null || true
           echo "✅ 兼容版已生成并加入暂存区"
 
       # Step 4: 扫描所有 JS 文件并生成 list.json（融合 Release 与自定义直链）
