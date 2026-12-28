@@ -101,75 +101,7 @@
 
 ### 📂 优质 (18 个)
 
-| 音源名称 | 更新时间 | 大小 | 下载直链 |
-| :--- | :--- | :--- | :--- |
-| **(推荐)裤佬SVIP音源（酷狗挂了）.js** | `2026-09-07` | 96.8 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260907/%28推荐%29裤佬SVIP音源（酷狗挂了）.js) |
-| **gdstudio音乐源 v1.0.1（仅支持网易）.js** | `2026-09-07` | 8.5 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260907/gdstudio音乐源%20v1.0.1（仅支持网易）.js) |
-| **lx-玉宁熙V1.2.2.js** | `2026-09-07` | 143.9 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260907/lx-玉宁熙V1.2.2.js) |
-| **stellarwave-v3.2.0.js** | `2026-09-07` | 78.0 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260907/stellarwave-v3.2.0.js) |
-| **全豆要-聚合音源-V4.1（酷狗挂了）.js** | `2026-09-07` | 31.6 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260907/全豆要-聚合音源-V4.1（酷狗挂了）.js) |
-| **墨澜音乐源v2.3.0.js** | `2026-09-07` | 86.8 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260907/墨澜音乐源v2.3.0.js) |
-| **屿溪-终章.js** | `2026-09-07` | 125.1 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260907/屿溪-终章.js) |
-| **幻音音源 v3.js** | `2026-09-07` | 7.1 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260907/幻音音源%20v3.js) |
-| **念心音源 v1.0.2.js** | `2026-09-07` | 26.0 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260907/念心音源%20v1.0.2.js) |
-| **收集の聚合接口.js** | `2026-09-07` | 2.9 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260907/收集の聚合接口.js) |
-| **溯音音源_v1.js** | `2026-09-07` | 17.2 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260907/溯音音源_v1.js) |
-| **独家音源V5.js** | `2026-09-07` | 61.4 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260907/独家音源V5.js) |
-| **稳定版音源 v1.0.3.js** | `2026-09-07` | 3.2 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260907/稳定版音源%20v1.0.3.js) |
-| **统一音乐源.js** | `2026-09-07` | 9.0 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260907/统一音乐源.js) |
-| **聚合API接口 (CF) v3.js** | `2026-09-07` | 1005 B | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260907/聚合API接口%20%28CF%29%20v3.js) |
-| **西瓜聚合.js** | `2026-09-07` | 41.8 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260907/西瓜聚合.js) |
-| **非常刀 v5.js** | `2026-09-07` | 17.4 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260907/非常刀%20v5.js) |
-| **𝖧౿ᥣᥣ𝗈 Ԝ𝗈𝗋ᥣᑯ260809.js** | `2026-09-07` | 21.0 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260907/𝖧౿ᥣᥣ𝗈%20Ԝ𝗈𝗋ᥣᑯ260809.js) |
 
----
-
-## V260817
-
-### 📂 推荐 (8 个)
-
-| 音源名称 | 更新时间 | 大小 | 下载直链 |
-| :--- | :--- | :--- | :--- |
-| **墨澜音乐源v2.3.0.js** | `2026-08-17` | 86.8 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260817/推荐/墨澜音乐源v2.3.0.js) |
-| **HYWmusic_beta_公益测试.js** | `2026-08-17` | 8.8 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260817/推荐/HYWmusic_beta_公益测试.js) |
-| **K×H测试 v1.7.17.js** | `2026-08-17` | 66.7 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260817/推荐/K×H测试%20v1.7.17.js) |
-| **lx-玉宁熙V1.2.2.js** | `2026-08-17` | 143.9 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260817/推荐/lx-玉宁熙V1.2.2.js) |
-| **xinghai-music-sourcev2.3.11.js** | `2026-08-17` | 12.0 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260817/推荐/xinghai-music-sourcev2.3.11.js) |
-| **墨澜聚合音源 v2.0.0.js** | `2026-08-17` | 62.3 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260817/推荐/墨澜聚合音源%20v2.0.0.js) |
-| **屿溪-终章.js** | `2026-08-17` | 125.1 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260817/推荐/屿溪-终章.js) |
-| **独家音源V5.js** | `2026-08-17` | 61.4 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260817/推荐/独家音源V5.js) |
-
-### 📂 其他 (14 个)
-
-| 音源名称 | 更新时间 | 大小 | 下载直链 |
-| :--- | :--- | :--- | :--- |
-| **(推荐)裤佬SVIP音源（酷狗挂了）.js** | `2026-08-17` | 96.8 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260817/其他/%28推荐%29裤佬SVIP音源（酷狗挂了）.js) |
-| **Hei Music1.3.1 (1).js** | `2026-08-17` | 53.4 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260817/其他/Hei%20Music1.3.1%20%281%29.js) |
-| **gdstudio音乐源 v1.0.1（仅支持网易）.js** | `2026-08-17` | 8.5 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260817/其他/gdstudio音乐源%20v1.0.1（仅支持网易）.js) |
-| **全豆要-聚合音源-V4.1（酷狗挂了）.js** | `2026-08-17` | 31.6 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260817/其他/全豆要-聚合音源-V4.1（酷狗挂了）.js) |
-| **念心音源 v1.0.2.js** | `2026-08-17` | 26.0 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260817/其他/念心音源%20v1.0.2.js) |
-| **收集の聚合接口.js** | `2026-08-17` | 2.9 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260817/其他/收集の聚合接口.js) |
-| **星澜.js** | `2026-08-17` | 71.3 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260817/其他/星澜.js) |
-| **溯音音源_v1.js** | `2026-08-17` | 17.2 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260817/其他/溯音音源_v1.js) |
-| **稳定版音源 v1.0.3.js** | `2026-08-17` | 3.2 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260817/其他/稳定版音源%20v1.0.3.js) |
-| **统一音乐源.js** | `2026-08-17` | 9.0 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260817/其他/统一音乐源.js) |
-| **聚合API接口 (CF) v3.js** | `2026-08-17` | 1005 B | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260817/其他/聚合API接口%20%28CF%29%20v3.js) |
-| **西瓜聚合.js** | `2026-08-17` | 41.8 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260817/其他/西瓜聚合.js) |
-| **非常刀 v5.js** | `2026-08-17` | 17.4 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260817/其他/非常刀%20v5.js) |
-| **𝖧౿ᥣᥣ𝗈 Ԝ𝗈𝗋ᥣᑯ260809.js** | `2026-08-17` | 21.0 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260817/其他/𝖧౿ᥣᥣ𝗈%20Ԝ𝗈𝗋ᥣᑯ260809.js) |
-
-### 📂 未测试 (2 个)
-
-| 音源名称 | 更新时间 | 大小 | 下载直链 |
-| :--- | :--- | :--- | :--- |
-| **野花音源_.js** | `2026-08-17` | 9.8 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260817/未测试/野花音源_.js) |
-| **野草音源.js** | `2026-08-17` | 9.0 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V260817/未测试/野草音源.js) |
-
----
-
-## V260810
-
-### 📂 推荐 (4 个)
 
 | 音源名称 | 更新时间 | 大小 | 下载直链 |
 | :--- | :--- | :--- | :--- |
