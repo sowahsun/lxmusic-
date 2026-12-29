@@ -122,6 +122,14 @@ jobs:
       # 必须在扫描 list.json 之前做并 git add：扫描只认 git 跟踪文件；
       # 兼容文件此时未提交、查不到提交时间，扫描会用生成时间（当下），
       # 这样 PHP 按时间排序时取到的最新就是兼容版。
+      - name: Fetch 六源合一 lx source
+        run: |
+          SRC_DIR="${UPSTREAM_EXTRACTED_DIR:-$(ls -d V[0-9]* 2>/dev/null | grep -v 安卓 | sort | tail -n 1)}"
+          mkdir -p "$SRC_DIR/优质"
+          curl -fsSL "https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/lx.plugin.js" -o "$SRC_DIR/优质/六源合一.js"
+          echo "✅ 六源合一已拉取: $(wc -c < "$SRC_DIR/优质/六源合一.js") 字节"
+          git add -- "$SRC_DIR/优质/六源合一.js"
+
       - name: Convert V120609 to Android6 compatible
         run: |
           SRC_DIR="${UPSTREAM_EXTRACTED_DIR:-$(ls -d V[0-9]* 2>/dev/null | grep -v 安卓 | sort | tail -n 1)}"
