@@ -4,6 +4,8 @@
 
 ## 📑 目录
 
+- [V270101-安卓6兼容](#v270101-安卓6兼容)
+- [V270101](#v270101)
 - [V261228-安卓6兼容](#v261228-安卓6兼容)
 - [V261228](#v261228)
 - [V120609-安卓6兼容](#v120609-安卓6兼容)
@@ -25,7 +27,91 @@
 - [V2603](#v2603)
 - [v260212](#v260212)
 
-**当前收录音源总数：386 个**
+**当前收录音源总数：442 个**
+
+---
+
+## V270101-安卓6兼容
+
+### 📂 一般 (13 个)
+
+| 音源名称 | 更新时间 | 大小 | 下载直链 |
+| :--- | :--- | :--- | :--- |
+| **stellarwave-v4.0.2.js** | `2026-12-31` | 153.8 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/一般/stellarwave-v4.0.2.js) |
+| **小Q_lxgateway聚合音源.js** | `2026-12-31` | 18.2 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/一般/小Q_lxgateway聚合音源.js) |
+| **屿溪终章修复V1.js** | `2026-12-31` | 34.8 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/一般/屿溪终章修复V1.js) |
+| **幻音音源 v3.js** | `2026-12-31` | 19.8 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/一般/幻音音源%20v3.js) |
+| **念心音源 v1.0.2.js** | `2026-12-31` | 42.1 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/一般/念心音源%20v1.0.2.js) |
+| **杰翔聚合音源2.4.9.js** | `2026-12-31` | 161.2 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/一般/杰翔聚合音源2.4.9.js) |
+| **溯音音源_v1.js** | `2026-12-31` | 38.0 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/一般/溯音音源_v1.js) |
+| **轻量音源_多源并行（网易云和咪咕挂了）.js** | `2026-12-31` | 32.4 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/一般/轻量音源_多源并行（网易云和咪咕挂了）.js) |
+| **非常刀 v5.js** | `2026-12-31` | 51.7 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/一般/非常刀%20v5.js) |
+| **HYWmusic_公益版-lx_v1.3.2.js** | `2026-12-31` | 49.0 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/一般/HYWmusic_公益版-lx_v1.3.2.js) |
+| **aya音源v1.0.2（QQ无下载）.js** | `2026-12-31` | 88.6 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/一般/aya音源v1.0.2（QQ无下载）.js) |
+| **lx-玉宁熙1.2.5.js** | `2026-12-31` | 242.6 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/一般/lx-玉宁熙1.2.5.js) |
+| **stellarwave-v0.0.14.js** | `2026-12-31` | 103.2 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/一般/stellarwave-v0.0.14.js) |
+
+### 📂 优质 (15 个)
+
+| 音源名称 | 更新时间 | 大小 | 下载直链 |
+| :--- | :--- | :--- | :--- |
+| **星海音乐源 v3.2.23.js** | `2026-12-31` | 51.9 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/优质/星海音乐源%20v3.2.23.js) |
+| **栖弦Dev1.1.2蛊.js** | `2026-12-31` | 166.0 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/优质/栖弦Dev1.1.2蛊.js) |
+| **独家音源-v9.js** | `2026-12-31` | 72.4 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/优质/独家音源-v9.js) |
+| **裤佬SVIP音源(二改整合版) v3.1.0.js** | `2026-12-31` | 49.4 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/优质/裤佬SVIP音源%28二改整合版%29%20v3.1.0.js) |
+| **回避聚合V0.0.1.js** | `2026-12-31` | 179.4 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/优质/回避聚合V0.0.1.js) |
+| **墨澜音乐源v2.5.1.js** | `2026-12-31` | 580.0 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/优质/墨澜音乐源v2.5.1.js) |
+| **宇宙音源 v1.0.3.js** | `2026-12-31` | 57.8 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/优质/宇宙音源%20v1.0.3.js) |
+| **安妮独家音源 v7.01 洛雪兼容版.js** | `2026-12-31` | 39.4 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/优质/安妮独家音源%20v7.01%20洛雪兼容版.js) |
+| **拾光音源 春·谷雨.js** | `2026-12-31` | 129.9 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/优质/拾光音源%20春·谷雨.js) |
+| **星尘音源 V1.1.0.js** | `2026-12-31` | 154.4 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/优质/星尘音源%20V1.1.0.js) |
+| **三音源融合V9.9.9.js** | `2026-12-31` | 672.7 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/优质/三音源融合V9.9.9.js) |
+| **六源合一 音源1.7.6.js** | `2026-12-31` | 365.2 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/优质/六源合一%20音源1.7.6.js) |
+| **六源合一.js** | `2026-12-31` | 365.2 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/优质/六源合一.js) |
+| **fish_music 1.10.08.js** | `2026-12-31` | 894.1 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/优质/fish_music%201.10.08.js) |
+| **HelloWorld音源(中秋快乐).js** | `2026-12-31` | 46.2 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101-安卓6兼容/优质/HelloWorld音源%28中秋快乐%29.js) |
+
+---
+
+## V270101
+
+### 📂 一般 (13 个)
+
+| 音源名称 | 更新时间 | 大小 | 下载直链 |
+| :--- | :--- | :--- | :--- |
+| **HYWmusic_公益版-lx_v1.3.2.js** | `2026-12-31` | 23.7 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/一般/HYWmusic_公益版-lx_v1.3.2.js) |
+| **aya音源v1.0.2（QQ无下载）.js** | `2026-12-31` | 51.6 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/一般/aya音源v1.0.2（QQ无下载）.js) |
+| **lx-玉宁熙1.2.5.js** | `2026-12-31` | 141.2 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/一般/lx-玉宁熙1.2.5.js) |
+| **stellarwave-v0.0.14.js** | `2026-12-31` | 47.6 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/一般/stellarwave-v0.0.14.js) |
+| **stellarwave-v4.0.2.js** | `2026-12-31` | 72.6 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/一般/stellarwave-v4.0.2.js) |
+| **小Q_lxgateway聚合音源.js** | `2026-12-31` | 9.1 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/一般/小Q_lxgateway聚合音源.js) |
+| **屿溪终章修复V1.js** | `2026-12-31` | 13.0 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/一般/屿溪终章修复V1.js) |
+| **幻音音源 v3.js** | `2026-12-31` | 7.1 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/一般/幻音音源%20v3.js) |
+| **念心音源 v1.0.2.js** | `2026-12-31` | 26.0 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/一般/念心音源%20v1.0.2.js) |
+| **杰翔聚合音源2.4.9.js** | `2026-12-31` | 83.1 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/一般/杰翔聚合音源2.4.9.js) |
+| **溯音音源_v1.js** | `2026-12-31` | 17.2 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/一般/溯音音源_v1.js) |
+| **轻量音源_多源并行（网易云和咪咕挂了）.js** | `2026-12-31` | 25.8 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/一般/轻量音源_多源并行（网易云和咪咕挂了）.js) |
+| **非常刀 v5.js** | `2026-12-31` | 17.4 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/一般/非常刀%20v5.js) |
+
+### 📂 优质 (15 个)
+
+| 音源名称 | 更新时间 | 大小 | 下载直链 |
+| :--- | :--- | :--- | :--- |
+| **HelloWorld音源(中秋快乐).js** | `2026-12-31` | 20.9 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/优质/HelloWorld音源%28中秋快乐%29.js) |
+| **fish_music 1.10.08.js** | `2026-12-31` | 856.3 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/优质/fish_music%201.10.08.js) |
+| **三音源融合V9.9.9.js** | `2026-12-31` | 426.1 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/优质/三音源融合V9.9.9.js) |
+| **六源合一 音源1.7.6.js** | `2026-12-31` | 277.7 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/优质/六源合一%20音源1.7.6.js) |
+| **六源合一.js** | `2026-12-31` | 277.7 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/优质/六源合一.js) |
+| **回避聚合V0.0.1.js** | `2026-12-31` | 81.7 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/优质/回避聚合V0.0.1.js) |
+| **墨澜音乐源v2.5.1.js** | `2026-12-31` | 557.1 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/优质/墨澜音乐源v2.5.1.js) |
+| **宇宙音源 v1.0.3.js** | `2026-12-31` | 20.0 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/优质/宇宙音源%20v1.0.3.js) |
+| **安妮独家音源 v7.01 洛雪兼容版.js** | `2026-12-31` | 20.9 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/优质/安妮独家音源%20v7.01%20洛雪兼容版.js) |
+| **拾光音源 春·谷雨.js** | `2026-12-31` | 71.5 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/优质/拾光音源%20春·谷雨.js) |
+| **星尘音源 V1.1.0.js** | `2026-12-31` | 74.7 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/优质/星尘音源%20V1.1.0.js) |
+| **星海音乐源 v3.2.23.js** | `2026-12-31` | 24.9 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/优质/星海音乐源%20v3.2.23.js) |
+| **栖弦Dev1.1.2蛊.js** | `2026-12-31` | 89.8 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/优质/栖弦Dev1.1.2蛊.js) |
+| **独家音源-v9.js** | `2026-12-31` | 62.6 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/优质/独家音源-v9.js) |
+| **裤佬SVIP音源(二改整合版) v3.1.0.js** | `2026-12-31` | 22.1 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V270101/优质/裤佬SVIP音源%28二改整合版%29%20v3.1.0.js) |
 
 ---
 
@@ -53,7 +139,7 @@
 
 | 音源名称 | 更新时间 | 大小 | 下载直链 |
 | :--- | :--- | :--- | :--- |
-| **六源合一.js** | `2026-12-29` | 365.2 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V261228-安卓6兼容/优质/六源合一.js) |
+| **六源合一.js** | `2026-12-30` | 365.2 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V261228-安卓6兼容/优质/六源合一.js) |
 | **HelloWorld音源(中秋快乐).js** | `2026-12-28` | 46.2 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V261228-安卓6兼容/优质/HelloWorld音源%28中秋快乐%29.js) |
 | **fish_music 1.10.07.js** | `2026-12-28` | 770.7 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V261228-安卓6兼容/优质/fish_music%201.10.07.js) |
 | **三音源融合V9.9.9.js** | `2026-12-28` | 672.7 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V261228-安卓6兼容/优质/三音源融合V9.9.9.js) |
@@ -95,7 +181,7 @@
 
 | 音源名称 | 更新时间 | 大小 | 下载直链 |
 | :--- | :--- | :--- | :--- |
-| **六源合一.js** | `2026-12-29` | 277.7 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V261228/优质/六源合一.js) |
+| **六源合一.js** | `2026-12-30` | 277.7 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V261228/优质/六源合一.js) |
 | **HelloWorld音源(中秋快乐).js** | `2026-12-28` | 20.9 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V261228/优质/HelloWorld音源%28中秋快乐%29.js) |
 | **fish_music 1.10.07.js** | `2026-12-28` | 737.9 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V261228/优质/fish_music%201.10.07.js) |
 | **三音源融合V9.9.9.js** | `2026-12-28` | 426.1 KB | [📥 下载](https://raw.githubusercontent.com/sowahsun/lxmusic-/main/V261228/优质/三音源融合V9.9.9.js) |
